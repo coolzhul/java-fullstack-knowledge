@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 模块化开发详解，涵盖模块导入机制、包结构、__init__.py 和第三方包管理
 ---
 
 ## 5.1 什么是模块？什么是包？

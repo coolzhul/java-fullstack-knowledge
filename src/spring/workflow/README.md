@@ -9,6 +9,7 @@ tag:
   - Flowable
   - Activiti
   - BPMN
+description: 工作流引擎知识模块总览，涵盖 BPMN 2.0 流程建模标准、Flowable 与 Activiti 两大主流引擎的对比选型，以及流程设计、部署、执行和监控的完整知识体系
 ---
 
 # 工作流引擎

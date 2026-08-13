@@ -8,6 +8,7 @@ tag:
   - Java
   - 进阶
   - JVM
+description: Java 进阶模块，深入 JVM 原理与内存模型、垃圾回收机制、性能调优方法论和 23 种经典设计模式
 ---
 
 # Java进阶

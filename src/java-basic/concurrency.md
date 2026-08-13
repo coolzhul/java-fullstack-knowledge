@@ -9,6 +9,7 @@ tag:
   - 并发
   - 多线程
   - JUC
+description: Java 并发编程系统指南，涵盖线程创建与生命周期、synchronized 与 Lock 锁机制、JUC 并发工具类、线程池配置与调优、并发容器等核心知识
 ---
 
 # Java 并发编程
@@ -879,3 +880,10 @@ LongAdder, LongAccumulator, DoubleAdder, DoubleAccumulator
 // 字段更新器（更新对象的某个字段）
 AtomicIntegerFieldUpdater, AtomicLongFieldUpdater, AtomicReferenceFieldUpdater
 ```
+
+## 延伸阅读
+
+- [JVM 原理](../java-advanced/jvm.md) — 内存模型、JMM、线程安全底层原理
+- [Spring IOC](../spring/ioc.md) — Bean 生命周期、循环依赖（涉及多线程）
+- [Redis 分布式锁](../database/redis.md) — Redisson、RedLock 实现
+- [分布式锁](../distributed/transaction.md) — 分布式事务与一致性

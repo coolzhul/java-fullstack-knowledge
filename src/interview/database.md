@@ -1,3 +1,16 @@
+---
+title: 数据库面试题
+icon: mdi:database
+order: 3
+category:
+  - 面试
+tag:
+  - MySQL
+  - Redis
+  - Elasticsearch
+description: 数据库面试题，涵盖 MySQL 索引优化与 B+ 树、Redis 数据结构与持久化、Elasticsearch 检索原理及 SQL 调优实战
+---
+
 # 数据库面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -619,4 +632,11 @@ age=30
 - **为什么 InnoDB 建议用自增主键？** 自增主键保证数据按顺序插入，页分裂少，聚簇索引更紧凑
 - **什么是索引下推（ICP）？** MySQL 5.6+ 优化，在索引遍历过程中对 WHERE 条件过滤，减少回表次数
 :::
+
+## 延伸阅读
+
+- [MySQL](../database/mysql.md) — 索引、事务、锁机制
+- [MySQL 索引优化](../database/mysql-index.md) — B+Tree、最左前缀、索引失效
+- [Redis](../database/redis.md) — 缓存穿透/击穿/雪崩、分布式锁
+- [Elasticsearch](../database/es.md) — 倒排索引、搜索优化
 

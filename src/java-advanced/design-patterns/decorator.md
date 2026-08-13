@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 装饰器模式详解，动态地为对象添加额外职责，比继承更灵活，是 Java IO 流和 Spring AOP 的核心设计思想
 ---
 
 # 装饰器 Decorator

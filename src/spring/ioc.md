@@ -8,6 +8,7 @@ tag:
   - Spring
   - IOC
   - 依赖注入
+description: Spring IOC 控制反转核心原理，涵盖 Bean 生命周期、依赖注入方式、三级缓存解决循环依赖、BeanPostProcessor 扩展机制及容器初始化流程的源码级解析
 ---
 
 # Spring IOC
@@ -1272,6 +1273,8 @@ BeanFactoryPostProcessor 在 Bean 定义加载后、Bean 实例化前执行，�
 
 ## 延伸阅读
 
-- 下一篇：[Spring AOP](aop.md) — 切面编程、代理机制
+- 下一篇：[Spring AOP](aop.md) — 切面编程、代理机制、BeanPostProcessor
 - [Spring Boot](boot.md) — 自动配置、Starter 原理
 - [并发编程](../java-basic/concurrency.md) — 线程安全、锁机制
+- [Java 反射](../java-basic/reflection.md) — IOC 底层依赖反射创建 Bean
+- [Java 注解](../java-basic/generics.md) — @Component 等注解的原理

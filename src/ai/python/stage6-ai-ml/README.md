@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: AI 与机器学习阶段，从 Scikit-learn 传统 ML 到 PyTorch 深度学习，再到 LangChain 大模型应用
 ---
 
 # 阶段六：AI/ML 入门

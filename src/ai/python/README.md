@@ -7,6 +7,7 @@ category:
 tag:
   - Python
   - 编程语言
+description: Python 学习路线总览，从零基础到能做 AI 项目，涵盖基础语法、进阶特性、标准库和数据处理
 ---
 
 # Python 学习路线

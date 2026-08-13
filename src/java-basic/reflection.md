@@ -7,6 +7,7 @@ category:
 tag:
   - Java基础
   - 反射
+description: Java 反射机制深入解析，涵盖 Class 对象获取、字段方法构造器的运行时操作、动态代理、反射性能优化及在 Spring 等框架中的底层应用
 ---
 
 # Java 反射机制深入解析
@@ -920,4 +921,11 @@ char[] chars = (char[]) f.get("hello");
 3. Java 9+ 模块系统默认不允许反射访问内部 API，需要 `--add-opens` 显式开放
 4. 不要将用户输入作为反射参数（类名、方法名），防止注入攻击
 :::
+
+## 延伸阅读
+
+- [Spring AOP](../spring/aop.md) — AOP 底层依赖反射创建代理对象
+- [Spring IOC](../spring/ioc.md) — BeanFactory 依赖反射实例化 Bean
+- [JVM 原理](../java-advanced/jvm.md) — 类加载机制（反射触发类加载）
+- [注解](generics.md) — 注解通过反射读取
 

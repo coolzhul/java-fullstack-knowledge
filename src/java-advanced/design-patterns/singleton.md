@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 单例模式详解，保证类全局只有一个实例并提供统一访问点，涵盖饿汉、懒汉、双重检查锁和枚举等实现
 ---
 
 # 单例 Singleton

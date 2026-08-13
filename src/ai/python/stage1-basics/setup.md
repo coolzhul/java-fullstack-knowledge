@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 环境搭建指南，涵盖 Python 安装、pyenv 版本管理、venv 虚拟环境和 IDE 配置
 ---
 
 ## 1.1 Python 下载安装

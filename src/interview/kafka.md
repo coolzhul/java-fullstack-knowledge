@@ -1,3 +1,15 @@
+---
+title: Kafka 面试题
+icon: note
+order: 6
+category:
+  - 面试
+tag:
+  - Kafka
+  - 消息队列
+description: Kafka 面试题，涵盖消息队列选型对比、Kafka 架构原理、消息可靠性投递与顺序消费及性能优化策略
+---
+
 # Kafka 面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -164,3 +176,9 @@ graph TD
 2. **提升消费并发**：增加分区 + 消费者
 3. **削峰**：上游限流，避免突发流量打满
 :::
+
+## 延伸阅读
+
+- [Kafka 深度解析](../distributed/kafka.md) — 架构原理、存储机制、消费者组
+- [消息队列选型](../distributed/mq.md) — Kafka/RocketMQ/RabbitMQ 对比
+- [高并发架构](../architecture/high-concurrency.md) — 消息队列在高并发中的应用

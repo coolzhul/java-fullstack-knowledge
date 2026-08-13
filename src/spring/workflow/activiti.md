@@ -8,6 +8,7 @@ tag:
   - 工作流
   - Activiti
   - BPMN
+description: Activiti 工作流引擎实战指南，涵盖 BPMN 2.0 流程设计、流程部署与执行、任务分配与审批流转、监听器与服务任务及 Spring Boot 集成开发的完整实践
 ---
 
 # Activiti 工作流引擎

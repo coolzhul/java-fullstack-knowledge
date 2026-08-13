@@ -8,6 +8,7 @@ tag:
   - CI/CD
   - Jenkins
   - GitHub Actions
+description: CI/CD 持续集成与持续部署实战，涵盖 Jenkins、GitHub Actions 自动化流水线配置与最佳实践
 ---
 
 # CI/CD
@@ -357,3 +358,5 @@ GitHub 项目推荐 GitHub Actions（免费、配置简单、与 GitHub 深度�
 - [Docker & K8s](docker.md) — 容器化部署
 - [Nginx](nginx.md) — 反向代理、负载均衡
 - [Linux 常用命令](linux.md) — 服务器日常操作
+- [Spring Boot](../spring/boot.md) — Java 项目 CI/CD 实战
+- [Maven 构建管理](maven.md) — 构建生命周期、私服配置

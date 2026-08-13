@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - OOP
+description: Java 面向对象编程深度解析，从类与对象基础到封装继承多态核心机制，深入讲解 SOLID 设计原则、接口与抽象类、设计模式基础等进阶内容
 ---
 
 # Java 面向对象编程

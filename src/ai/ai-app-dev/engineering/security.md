@@ -7,6 +7,7 @@ category:
 tag:
   - 安全
   - 合规
+description: AI 应用安全与合规指南，涵盖 Prompt 注入防御、模型越狱防护、数据隐私保护和内容安全审核
 ---
 
 # 安全与合规

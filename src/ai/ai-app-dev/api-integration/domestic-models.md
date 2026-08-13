@@ -8,6 +8,7 @@ tag:
   - API
   - 智谱
   - 通义
+description: 国产大模型 API 全景指南，涵盖智谱 GLM、通义千问、DeepSeek 平台对接及多模型路由策略
 ---
 
 # 国产大模型 API 全景指南

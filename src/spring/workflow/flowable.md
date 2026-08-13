@@ -8,6 +8,7 @@ tag:
   - 工作流
   - Flowable
   - BPMN
+description: Flowable 工作流引擎全面讲解，涵盖 BPMN 2.0 核心元素、Spring Boot 集成、流程变量与表达式、网关与子流程、历史数据查询及生产环境性能优化策略
 ---
 
 # Flowable 工作流引擎

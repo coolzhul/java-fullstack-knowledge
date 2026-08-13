@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 类型系统深入，涵盖 TypeVar 泛型、Protocol 协议、Literal 类型和运行时类型检查
 ---
 
 ## 4.1 Python 类型系统的演进

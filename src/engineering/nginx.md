@@ -8,6 +8,7 @@ tag:
   - Nginx
   - 反向代理
   - 负载均衡
+description: Nginx 核心知识与实战配置，涵盖反向代理、负载均衡、静态资源服务与 HTTPS 配置等 Java 后端必备技能
 ---
 
 # Nginx

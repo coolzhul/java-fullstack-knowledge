@@ -11,6 +11,7 @@ tag:
   - Nacos
   - Gateway
   - Sentinel
+description: Spring Cloud 微服务架构实战指南，涵盖服务注册发现（Nacos）、配置中心、API 网关（Gateway）、熔断限流（Sentinel）、分布式事务等核心组件的原理与落地实践
 ---
 
 # Spring Cloud

@@ -8,6 +8,7 @@ tag:
   - Java
   - LangChain4j
   - Spring AI
+description: Java AI 生产落地模块，涵盖 LangChain4j 框架、Spring AI 集成和生产级 AI 应用最佳实践
 ---
 
 # Java AI 生产落地

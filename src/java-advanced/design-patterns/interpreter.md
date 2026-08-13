@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 解释器模式详解，定义语法表示并构建解释器解析特定语言，适用于表达式求值和规则引擎
 ---
 
 # 解释器 Interpreter

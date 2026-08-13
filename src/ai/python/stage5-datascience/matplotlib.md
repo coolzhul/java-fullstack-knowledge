@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Matplotlib 数据可视化详解，涵盖折线图、柱状图、散点图、子图布局和样式美化
 ---
 
 ## 为什么需要可视化？

@@ -8,6 +8,7 @@ tag:
   - Maven
   - 构建工具
   - 依赖管理
+description: Maven 项目管理核心知识，涵盖 POM 配置、生命周期、依赖传递与冲突解决、私服搭建等实战内容
 ---
 
 # Maven 项目管理

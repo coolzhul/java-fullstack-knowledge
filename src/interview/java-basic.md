@@ -1,3 +1,19 @@
+---
+title: Java 基础面试题
+icon: mdi:language-java
+order: 1
+category:
+  - 面试
+tag:
+  - Java
+  - 集合
+  - 并发
+  - IO
+  - 泛型
+  - JVM
+description: Java 基础面试题，涵盖 ConcurrentHashMap 原理、HashMap 扩容机制、线程安全、泛型擦除和 JVM 内存模型
+---
+
 # Java 基础面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -592,6 +608,15 @@ pr.get();  // 永远返回 null
 |----------|---------|-------|----------|
 | 强引用 | 永不回收 | 正常 | 日常使用 |
 | 软引用 | 内存不足时回收 | 可能为 null | 本地缓存（Guava Cache） |
-| 弱引用 | 下次 GC 时回收 | 可能为 null | ThreadLocal、WeakHashMap |
-| 虚引用 | 随时回收 | 永远 null | 跟踪对象回收、管理堆外内存 |
+|| 弱引用 | 下次 GC 时回收 | 可能为 null | ThreadLocal、WeakHashMap |
+|| 虚引用 | 随时回收 | 永远 null | 跟踪对象回收、管理堆外内存 |
+
+## 延伸阅读
+
+- [Java 集合框架](../java-basic/collection.md) — ArrayList、HashMap 底层原理
+- [Java 并发编程](../java-basic/concurrency.md) — 线程池、锁机制、JUC
+- [Java IO/NIO](../java-basic/io.md) — BIO、NIO、AIO 模型
+- [Java 泛型](../java-basic/generics.md) — 类型擦除、通配符
+- [Java 反射](../java-basic/reflection.md) — 动态代理、注解处理
+- [JVM 原理](../java-advanced/jvm.md) — 内存模型、类加载、垃圾回收
 

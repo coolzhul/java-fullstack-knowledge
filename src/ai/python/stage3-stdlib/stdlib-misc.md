@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 标准库杂项，涵盖 os、sys、shutil、hashlib、functools、itertools 等常用工具模块
 ---
 
 ## 10.1 itertools — 迭代器工具

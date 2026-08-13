@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: NumPy 数值计算详解，掌握 ndarray 数组操作、广播机制、线性代数和高效数值运算
 ---
 
 ## 为什么需要 NumPy？

@@ -8,6 +8,7 @@ tag:
   - 数据库
   - MySQL
   - Redis
+description: 数据库技术模块总览，涵盖 MySQL、Redis、Elasticsearch 等主流数据库的核心知识点与学习路径
 ---
 
 # 数据库技术

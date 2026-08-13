@@ -7,6 +7,7 @@ category:
 tag:
   - Agent
   - Function Calling
+description: Function Calling 工具调用机制详解，让 LLM 从被动回答进化为主动执行，是 Agent 的核心能力
 ---
 
 ## 引言：让 LLM 长出"手和脚"

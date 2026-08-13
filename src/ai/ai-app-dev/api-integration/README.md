@@ -7,6 +7,7 @@ category:
 tag:
   - API
   - OpenAI
+description: 大模型 API 集成模块，涵盖 OpenAI API 对接、国产大模型适配、SSE 流式输出和多模态能力调用
 ---
 
 # API 集成

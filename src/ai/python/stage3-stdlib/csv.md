@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python CSV 文件处理详解，涵盖 csv 模块读写、DictReader 和大数据量处理策略
 ---
 
 CSV（Comma-Separated Values）是数据交换的经典格式。Excel、数据库导出、日志分析都离不开它。

@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 运算符详解，涵盖算术、比较、逻辑、位运算和赋值运算符，以及运算符优先级
 ---
 
 ## 3.1 算术运算符

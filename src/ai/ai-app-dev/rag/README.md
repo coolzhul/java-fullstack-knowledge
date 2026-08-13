@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - 向量数据库
+description: RAG 检索增强生成模块，解决大模型知识截止与幻觉问题，构建企业级知识库系统
 ---
 
 # RAG 检索增强生成

@@ -4,6 +4,7 @@ icon: robot
 order: 10
 category:
   - AI
+description: AI 技术学习路线总览，从 Python 基础到 AI 大模型应用开发，涵盖 Prompt 工程、API 集成、RAG 和 Agent
 ---
 
 # AI 学习路线

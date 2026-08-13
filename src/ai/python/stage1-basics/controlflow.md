@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 条件与循环详解，涵盖 if/elif/else 分支、for/while 循环、列表推导式和生成器表达式
 ---
 
 ## 6.1 if/elif/else

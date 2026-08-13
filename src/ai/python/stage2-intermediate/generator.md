@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 生成器详解，涵盖 yield 语法、生成器表达式、惰性求值和无限序列处理
 ---
 
 ## 3.1 什么是生成器？为什么需要？

@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - 检索
+description: RAG 检索策略详解，涵盖向量检索、关键词检索、混合检索和重排序，是 RAG 系统的核心竞争力
 ---
 
 # 检索策略：RAG 系统的核心竞争力

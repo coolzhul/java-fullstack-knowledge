@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 享元模式详解，通过共享细粒度对象减少内存消耗，适用于大量相似对象的场景如线程池和字符串缓存
 ---
 
 # 享元 Flyweight

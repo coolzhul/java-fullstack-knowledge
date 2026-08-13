@@ -8,6 +8,7 @@ tag:
   - Docker
   - 容器化
   - DevOps
+description: Docker 容器化技术实战，涵盖 Dockerfile 编写、Java 应用容器化、Docker Compose 编排与镜像优化
 ---
 
 # Docker 容器化技术
@@ -3021,3 +3022,10 @@ docker diff myapp
 8. 敏感信息通过环境变量或 secrets 传递，不写入镜像
 9. Docker Compose 管理多服务依赖
 10. CI/CD 中构建镜像并推送到私有仓库
+
+## 延伸阅读
+
+- [CI/CD 自动化部署](cicd.md) — Jenkins、GitHub Actions 流水线
+- [Nginx](nginx.md) — 反向代理、负载均衡
+- [Spring Boot](../spring/boot.md) — Java 应用容器化最佳实践
+- [MySQL](../database/mysql.md) — 数据库容器化部署

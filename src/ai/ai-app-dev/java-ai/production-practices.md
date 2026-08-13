@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 生产
+description: AI 生产实践指南，从 Demo 到生产级 AI 应用的完整路径，涵盖异常处理、性能优化和可观测性
 ---
 
 # 生产实践：从 Demo 到生产级的 AI 应用

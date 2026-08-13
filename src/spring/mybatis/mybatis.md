@@ -8,6 +8,7 @@ tag:
   - MyBatis
   - ORM
   - 动态SQL
+description: MyBatis 核心原理深度解析，涵盖 SqlSession 运行机制、动态 SQL 灵活应用、一级二级缓存源码、插件扩展机制及与 Hibernate/JPA 的对比选型
 ---
 
 # MyBatis 核心原理
@@ -530,5 +531,7 @@ MyBatis 使用 JDK 动态代理，对 Executor、StatementHandler、ParameterHan
 ## 延伸阅读
 
 - [MyBatis-Plus 实战](mybatis-plus.md) — 通用 CRUD、条件构造器、代码生成器
-- [MySQL](../database/mysql.md) — 索引优化、SQL 调优
-- [Spring Boot](../spring/boot.md) — 自动配置原理
+- [MySQL](../../database/mysql.md) — 索引优化、SQL 调优
+- [Spring Boot](../../spring/boot.md) — 自动配置原理
+- [MySQL 索引优化](../../database/mysql-index.md) — B+Tree、最左前缀
+- [Spring AOP](../../spring/aop.md) — MyBatis 插件基于动态代理

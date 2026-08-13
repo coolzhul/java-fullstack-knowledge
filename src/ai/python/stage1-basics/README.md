@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 基础入门阶段，涵盖环境搭建、变量类型、运算符、数据结构、字符串、条件循环、函数、文件和异常处理
 ---
 
 # 阶段一：基础入门

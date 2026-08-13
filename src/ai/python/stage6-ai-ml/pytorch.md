@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: PyTorch 深度学习框架详解，掌握张量操作、自动微分、神经网络构建和模型训练流程
 ---
 
 ## 为什么需要深度学习？

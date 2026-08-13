@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Pandas 数据分析详解，掌握 DataFrame 操作、数据清洗、聚合统计和时间序列处理
 ---
 
 ## 为什么需要 Pandas？

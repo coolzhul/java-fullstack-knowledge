@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 命令模式详解，将请求封装为对象，实现参数化、排队、撤销和日志记录，适用于 GUI 操作和任务队列
 ---
 
 # 命令 Command

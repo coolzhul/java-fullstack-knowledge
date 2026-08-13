@@ -7,6 +7,7 @@ category:
 tag:
   - Prompt
   - AI
+description: Prompt 工程基础，涵盖角色设定、输出格式控制、示例引导和上下文管理等核心提示技巧
 ---
 
 # Prompt 工程基础：从入门到实战

@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 函数详解，涵盖定义与调用、参数类型、默认参数、可变参数、闭包和作用域规则
 ---
 
 ## 7.1 定义和调用

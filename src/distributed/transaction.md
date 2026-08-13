@@ -9,6 +9,7 @@ tag:
   - Seata
   - TCC
   - Saga
+description: 分布式事务解决方案全解析，涵盖 2PC、TCC、Saga、Seata 等方案的原理对比与实战选型
 ---
 
 # 分布式事务

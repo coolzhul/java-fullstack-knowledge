@@ -10,6 +10,7 @@ tag:
   - JWT
   - OAuth2
   - 安全
+description: Spring Security 安全框架系统指南，涵盖认证授权核心原理、JWT 与 OAuth2 集成、会话管理、CSRF 防护、权限控制模型及前后端分离安全方案
 ---
 
 # Spring Security
@@ -396,3 +397,5 @@ JWT 无状态，Token 自包含用户信息，服务端不存储，适合微服�
 - 上一篇：[Spring Cloud](cloud.md) — 微服务架构、服务治理
 - [高并发架构](../architecture/high-concurrency.md) — 缓存、限流、降级
 - [数据库优化](../database/mysql.md) — 索引、事务、分库分表
+- [Spring Boot](boot.md) — Security 自动配置
+- [Redis](../database/redis.md) — Token 存储、限流

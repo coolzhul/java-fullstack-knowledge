@@ -1,3 +1,17 @@
+---
+title: 并发编程面试题
+icon: concurrent
+order: 4
+category:
+  - 面试
+tag:
+  - 多线程
+  - JUC
+  - 线程池
+  - 锁
+description: 并发编程面试题，涵盖线程池核心参数与拒绝策略、synchronized 与 ReentrantLock、CAS 原理、AQS 框架和并发容器
+---
+
 # 并发编程面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -560,4 +574,11 @@ try {
 - ReentrantReadWriteLock 可以设置为非公平模式（默认非公平，写线程可以插队）
 - 使用 JDK 8 的 `StampedLock`，支持乐观读，完全避免写饥饿
 :::
+
+## 延伸阅读
+
+- [Java 并发编程](../java-basic/concurrency.md) — 线程、锁、JUC 完整教程
+- [JVM 原理](../java-advanced/jvm.md) — 内存模型 JMM、happens-before
+- [Redis 分布式锁](../database/redis.md) — Redisson 实现
+- [分布式事务](../distributed/transaction.md) — 分布式环境下的并发控制
 

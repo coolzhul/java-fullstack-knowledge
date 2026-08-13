@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Hugging Face 平台详解，掌握 Transformers 库加载预训练模型和 Tokenizer 文本处理
 ---
 
 ## 大模型时代

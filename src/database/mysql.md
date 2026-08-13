@@ -10,6 +10,7 @@ tag:
   - 事务
   - 锁
   - SQL优化
+description: MySQL 核心知识系统讲解，涵盖索引原理与优化、事务隔离级别、锁机制与 SQL 调优实战
 ---
 
 # MySQL
@@ -1013,156 +1014,40 @@ SET GLOBAL long_query_time = 1;  -- 超过 1 秒记录
 
 ## 主从复制与读写分离
 
-### 主从复制原理
+MySQL 主从复制是实现高可用和读写分离的基础。核心原理是通过 binlog 将主库的数据变更同步到从库，支持异步、半同步和全同步三种模式。
 
-```mermaid
-sequenceDiagram
-    participant Client as 客户端
-    participant Master as 主库 (Master)
-    participant Slave as 从库 (Slave)
-
-    Client->>Master: 写入事务 (INSERT/UPDATE)
-    Master->>Master: 1. 写入 redo log
-    Master->>Master: 2. 写入 binlog
-    Master-->>Client: 返回成功
-
-    Note over Master,Slave: 异步复制过程
-    Master->>Slave: Dump Thread 发送 binlog
-    Slave->>Slave: IO Thread 接收 → 写入 relay log
-    Slave->>Slave: SQL Thread 读取 relay log → 重放 SQL
-```
-
-**复制延迟的常见原因**：
-- 单 SQL Thread 重放（MySQL 5.6 前串行）
-- MySQL 5.6+ 支持多线程重放（基于库级别的并行）
-- 大事务、DDL 操作会阻塞复制
-
-### 读写分离架构
-
-```mermaid
-graph TD
-    Client["客户端应用"]
-    Proxy["读写分离代理<br/>ShardingSphere / MyCat"]
-
-    Client --> Proxy
-    Proxy -->|写操作| Master["主库<br/>Master"]
-    Proxy -->|读操作| Slave1["从库 1<br/>Slave"]
-    Proxy -->|读操作| Slave2["从库 2<br/>Slave"]
-
-    Master -->|binlog 同步| Slave1
-    Master -->|binlog 同步| Slave2
-
-    style Master fill:#ffcdd2
-    style Slave1 fill:#e8f5e9
-    style Slave2 fill:#e8f5e9
-```
-
-ShardingSphere 读写分离配置示例：
-
-```yaml
-spring:
-  shardingsphere:
-    datasource:
-      names: master,slave0,slave1
-      master:
-        type: com.zaxxer.hikari.HikariDataSource
-        jdbc-url: jdbc:mysql://master-host:3306/db
-      slave0:
-        type: com.zaxxer.hikari.HikariDataSource
-        jdbc-url: jdbc:mysql://slave0-host:3306/db
-      slave1:
-        type: com.zaxxer.hikari.HikariDataSource
-        jdbc-url: jdbc:mysql://slave1-host:3306/db
-    rules:
-      readwrite-splitting:
-        data-sources:
-          rw:
-            write-data-source-name: master
-            read-data-source-names: slave0,slave1
-            load-balancer-name: round-robin
-        load-balancers:
-          round-robin:
-            type: ROUND_ROBIN
-```
-
-::: warning 读写分离的数据一致性
-主从复制有延迟（通常几十毫秒到几秒）。写入主库后立即从从库读取可能读到旧数据。解决方案：1) 关键读走主库（@Master 注解）；2) 读自己的写（sticky session）；3) 接受最终一致性。
+::: tip 完整内容
+详细内容已拆分到独立文章，涵盖 binlog 格式对比、复制延迟优化、主从切换方案、读写分离实战等。
 :::
+
+**核心要点：**
+- **binlog 三种格式**：STATEMENT（语句级）、ROW（行级）、MIXED（混合），生产推荐 ROW
+- **复制模式**：异步（默认，延迟大）→ 半同步（after_commit / after_sync）→ 全同步（强一致但性能差）
+- **延迟优化**：多线程复制、拆分大事务、并行 SQL Thread（MySQL 8.0 writeset）
+- **读写分离中间件**：ShardingSphere-JDBC（应用层，推荐）/ ShardingSphere-Proxy / MyCat
+- **读自己的写**：sticky session、强制走主库、版本号校验
+
+- [主从复制与读写分离详解](./mysql-replication.md) — binlog 格式、复制模式、GTID、延迟优化、ShardingSphere 实战
 
 ---
 
 ## 分库分表
 
-### 什么时候需要分库分表？
+当单体 MySQL 的数据量或并发量达到瓶颈，且索引优化、读写分离、缓存等手段已用尽时，才考虑分库分表。
 
-```mermaid
-graph TD
-    Problem["性能瓶颈"] --> Check{"瓶颈在哪？"}
-
-    Check -->|查询慢| S1["索引优化"]
-    Check -->|并发高| S2["读写分离 + 缓存"]
-    Check -->|数据量大| S3["分库分表"]
-
-    S1 -->|不够| S2
-    S2 -->|不够| S3
-    S3 --> VS{"选哪种？"}
-    VS -->|按业务拆| V1["垂直分库/分表"]
-    VS -->|按数据量拆| V2["水平分表"]
-
-    style Problem fill:#ffcdd2
-    style S1 fill:#e8f5e9
-    style S2 fill:#fff3e0
-    style S3 fill:#e1f5fe
-```
-
-**单体 MySQL 的瓶颈**：
-- 单表数据量 > 5000 万行 → 查询变慢
-- 单库 QPS > 2000 → 连接池和 CPU 成为瓶颈
-- 磁盘空间不足
-
-**分库分表的代价**：
-- 跨库 JOIN 变复杂
-- 分布式事务问题
-- 全局 ID 生成
-- 数据迁移复杂
-- 运维成本高
-
-::: warning 建议
-优先考虑：**索引优化 → 读写分离 → 缓存**，确实需要再考虑分库分表。垂直拆分优先于水平拆分。
+::: warning 顺序很重要
+优化阶梯：**索引优化 → 读写分离 → 缓存 → 分库分表**。不要跳级，分库分表是最后手段。
 :::
 
-### 分库分表策略
+**核心要点：**
+- **垂直拆分**：按业务域分库（user_db / order_db），按冷热字段分表
+- **水平拆分**：按分片键 Hash/范围/一致性 Hash 将数据分散到多个表/库
+- **分片键选择**：查询高频、分布均匀、不可变 — 选错了很难改
+- **分布式 ID**：Snowflake（推荐）、号段模式（Leaf-segment）、Redis 自增
+- **跨库 JOIN**：字段冗余、全局表、内存 JOIN、ER 绑定表
+- **跨库分页**：二次查询、归并排序、禁止深度分页
 
-```mermaid
-graph TD
-    subgraph 垂直拆分["垂直拆分"]
-        direction LR
-        V1["垂直分库<br/>按业务拆到不同库<br/>user_db / order_db / product_db"]
-        V2["垂直分表<br/>按字段拆宽表<br/>user_basic(热字段) / user_detail(冷字段)"]
-    end
-
-    subgraph 水平拆分["水平拆分"]
-        direction LR
-        H1["水平分表<br/>同一张表按规则拆到多张表<br/>orders_0 ~ orders_15"]
-    end
-
-    style V1 fill:#e1f5fe
-    style V2 fill:#fff3e0
-    style H1 fill:#e8f5e9
-```
-
-**分片键选择**：
-- 尽量用查询条件中最常用的字段
-- 数据分布均匀（避免热点）
-- 不能修改（分片键决定了数据去哪个库/表）
-
-**常见分片算法对比**：
-
-| 算法 | 示例 | 优点 | 缺点 |
-|------|------|------|------|
-| Hash 取模 | `user_id % 16` | 简单、分布均匀 | 扩容需要数据迁移 |
-| 范围分片 | `id 1~1000万 → db1` | 扩容方便 | 可能有热点 |
-| 一致性 Hash | 环形 Hash 空间 | 扩容只需迁移部分数据 | 实现复杂 |
+- [分库分表详解](./mysql-sharding.md) — 分片算法、ShardingSphere 实战、分布式 ID、数据迁移方案
 
 ---
 

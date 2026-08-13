@@ -7,6 +7,7 @@ category:
 tag:
   - Agent
   - Function Calling
+description: Agent 智能体模块，掌握工具调用 Function Calling、ReAct 推理框架、多 Agent 协作和记忆系统
 ---
 
 # Agent 智能体

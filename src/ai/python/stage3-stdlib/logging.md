@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python logging 日志详解，涵盖日志级别、格式配置、Handler/Filter 和生产环境最佳实践
 ---
 
 ## 7.1 为什么不用 print？

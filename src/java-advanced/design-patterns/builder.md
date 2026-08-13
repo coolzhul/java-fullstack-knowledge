@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 建造者模式详解，将复杂对象的构建过程与表示分离，通过链式调用优雅构建不可变对象
 ---
 
 # 建造者 Builder

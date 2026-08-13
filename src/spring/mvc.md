@@ -8,6 +8,7 @@ tag:
   - Spring
   - Spring MVC
   - RESTful
+description: Spring MVC Web 开发全面指南，涵盖请求处理流程、参数绑定与校验、统一响应封装、全局异常处理、拦截器与过滤器区别及 RESTful API 设计规范
 ---
 
 # Spring MVC
@@ -1241,3 +1242,6 @@ A：通过 MultipartFile 接口接收文件，需要配置 MultipartResolver。S
 
 - 上一篇：[AOP 深入原理](./aop.md)
 - 下一篇：[Spring Boot](./boot.md)
+- [高并发架构](../architecture/high-concurrency.md) — 缓存、限流、降级
+- [MySQL](../database/mysql.md) — 索引优化、SQL 调优
+- [Redis](../database/redis.md) — 缓存实战、常见问题

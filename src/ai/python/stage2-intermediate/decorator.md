@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 装饰器详解，理解高阶函数与闭包，掌握函数装饰器、类装饰器和装饰器堆叠
 ---
 
 ## 2.1 什么是装饰器？

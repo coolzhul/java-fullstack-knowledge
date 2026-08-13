@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 策略模式详解，定义算法族并封装使可互换，消除复杂条件判断，是实现开闭原则的经典方案
 ---
 
 # 策略 Strategy

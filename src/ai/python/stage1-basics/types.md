@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 数据类型详解，涵盖整型、浮点、字符串、布尔、None 和类型转换，对比 Java 类型系统
 ---
 
 ## 2.1 什么是变量？Python 中变量本质是什么？

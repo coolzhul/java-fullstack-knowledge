@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - LangChain4j
+description: LangChain4j 框架详解，Java 开发者构建 AI 应用的利器，涵盖 AI Service、RAG 组件和工具集成
 ---
 
 # LangChain4j：Java 开发者的 AI 应用开发利器

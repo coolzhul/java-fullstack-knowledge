@@ -8,6 +8,7 @@ tag:
   - RPC
   - gRPC
   - Dubbo
+description: RPC 框架核心原理与实战，涵盖远程调用机制、序列化协议、负载均衡及 gRPC 与 Dubbo 对比
 ---
 
 # RPC 框架

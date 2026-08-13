@@ -8,6 +8,7 @@ tag:
   - Linux
   - Shell
   - 运维
+description: Linux 常用命令按场景分类整理，涵盖文件操作、进程管理、日志查看与性能排查等开发必备技能
 ---
 
 # Linux 常用命令

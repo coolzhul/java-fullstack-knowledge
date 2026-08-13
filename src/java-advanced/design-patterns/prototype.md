@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 原型模式详解，通过复制已有对象创建新对象，避免重复初始化开销，适用于创建成本大的场景
 ---
 
 # 原型 Prototype

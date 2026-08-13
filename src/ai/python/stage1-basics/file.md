@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 文件操作详解，涵盖 open 函数、读写模式、上下文管理器、路径操作和文件编码处理
 ---
 
 ## 8.1 open() 函数详解

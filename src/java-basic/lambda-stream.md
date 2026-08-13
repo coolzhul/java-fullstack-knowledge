@@ -9,6 +9,7 @@ tag:
   - 函数式编程
   - Stream
   - Lambda
+description: Lambda 与 Stream 函数式编程全面讲解，涵盖 Lambda 语法、函数式接口、方法引用、Stream 流式操作、并行流及函数式编程在实际开发中的最佳实践
 ---
 
 # Lambda 与 Stream 函数式编程

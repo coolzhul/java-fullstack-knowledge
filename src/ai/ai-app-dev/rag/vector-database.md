@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - 向量数据库
+description: 向量数据库详解，RAG 系统的记忆中枢，涵盖 Milvus、Chroma、Pinecone 等主流方案选型与实战
 ---
 
 # 向量数据库：RAG 系统的记忆中枢

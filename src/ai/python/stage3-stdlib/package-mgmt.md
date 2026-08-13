@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 包管理详解，涵盖 pip、venv、requirements.txt、Poetry 和 pyproject.toml 现代包管理
 ---
 
 Java 开发者熟悉的 Maven/Gradle 是构建工具 + 依赖管理的合体，Python 生态则把这两件事拆开了：**pip** 管依赖，**venv/Poetry** 管环境。先搞清楚这套体系的全貌：

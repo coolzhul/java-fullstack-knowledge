@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 代理模式详解，为对象提供代理控制访问，涵盖静态代理、JDK 动态代理和 CGLIB 代理三种实现方式
 ---
 
 # 代理 Proxy

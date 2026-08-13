@@ -7,6 +7,7 @@ category:
 tag:
   - Agent
   - ReAct
+description: ReAct 推理框架详解，通过思考-行动-观察循环让 Agent 逐步推理解决多步骤复杂问题
 ---
 
 ## 引言：从"一问一答"到"思考-行动-观察"

@@ -8,6 +8,7 @@ tag:
   - Java
   - 性能调优
   - JVM
+description: Java 性能调优方法论，涵盖 CPU/内存/IO 瓶颈诊断、JVM 参数优化、Arthas 工具使用及线上问题排查
 ---
 
 # Java 性能调优
@@ -575,3 +576,6 @@ graph LR
 - [JVM 原理](jvm.md) — 运行时数据区、类加载、JIT
 - [高并发架构](../architecture/high-concurrency.md) — 缓存、限流、降级
 - [MySQL](../database/mysql.md) — 索引优化、执行计划
+- [Redis](../database/redis.md) — 缓存调优、常见问题
+- [Docker 容器化](../engineering/docker.md) — 容器资源限制、JVM 参数配置
+- [消息队列](../distributed/mq.md) — 消息堆积排查

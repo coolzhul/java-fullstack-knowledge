@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 适配器模式详解，将不兼容的接口转换为客户端期望的形式，实现类的无缝对接与复用
 ---
 
 # 适配器 Adapter

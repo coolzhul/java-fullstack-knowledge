@@ -1,3 +1,17 @@
+---
+title: 架构设计面试题
+icon: mdi:office-building-cog
+order: 7
+category:
+  - 面试
+tag:
+  - 架构
+  - 高并发
+  - 微服务
+  - 系统设计
+description: 架构设计面试高频题，涵盖高并发限流熔断降级、微服务架构设计、系统设计方法论与分布式架构实战
+---
+
 # 架构设计面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -551,3 +565,11 @@ if (result == 1L) {
 - **下单后多久没支付怎么办？** 延迟消息（RocketMQ 延迟级）30 分钟后检查订单状态，未支付则取消并回滚库存
 - **库存回滚？** 支付超时取消 → 发消息 → 订单服务取消订单 → 库存服务回滚库存
 :::
+
+## 延伸阅读
+
+- [高并发架构](../architecture/high-concurrency.md) — 缓存、限流、降级策略
+- [微服务架构](../architecture/microservice.md) — 服务拆分、治理、通信
+- [Spring Cloud](../spring/cloud.md) — 微服务技术栈实战
+- [Redis](../database/redis.md) — 缓存实战、常见问题
+- [消息队列](../distributed/mq.md) — 异步解耦、削峰填谷

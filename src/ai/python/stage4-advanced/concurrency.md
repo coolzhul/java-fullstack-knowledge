@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 并发编程详解，涵盖 threading 线程、multiprocessing 进程、asyncio 协程和并发安全
 ---
 
 ## 1.1 进程 vs 线程 vs 协程

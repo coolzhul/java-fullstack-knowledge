@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 中介者模式详解，用中介对象封装对象间的交互，将多对多关系转化为一对多，降低系统耦合度
 ---
 
 # 中介者 Mediator

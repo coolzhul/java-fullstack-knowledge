@@ -1,8 +1,20 @@
+---
+title: MySQL 索引优化
+icon: index
+order: 7
+category:
+  - 数据库
+tag:
+  - MySQL
+  - 索引
+  - B+Tree
+  - SQL优化
+description: MySQL 索引深度解析，从 B+Tree 数据结构原理到索引优化实战，解决索引失效与慢查询问题
+---
+
 # MySQL 索引深度解析：B+Tree 原理与优化实战
 
 > 持续更新中 | 最后更新：2026-04-03
-
----
 
 ## ⭐⭐⭐ B+Tree 数据结构：MySQL 索引的基石
 

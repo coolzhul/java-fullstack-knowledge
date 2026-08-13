@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 责任链模式详解，将请求沿处理者链传递直到被处理，实现请求发送者与接收者的解耦，常用于审批流程和过滤器
 ---
 
 # 责任链 Chain of Responsibility

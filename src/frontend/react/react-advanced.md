@@ -10,6 +10,7 @@ tag:
   - Next.js
   - 服务端渲染
   - 源码
+description: React 进阶内容，涵盖设计哲学与单向数据流、性能优化策略、Next.js 服务端渲染及源码解析
 ---
 
 # 🚀 React 进阶

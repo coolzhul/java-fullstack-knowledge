@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python datetime 模块详解，涵盖日期时间创建、格式化解析、时区处理和 timedelta 运算
 ---
 
 Java 有 `java.time.LocalDate` / `LocalDateTime`（Java 8+），Python 有 `datetime` 模块。两者设计思路类似，但 Python 的时区处理更底层一些。

@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python collections 模块详解，掌握 defaultdict、Counter、OrderedDict、deque 和 namedtuple
 ---
 
 `collections` 模块提供了 Python 内置数据结构（dict、list、set、tuple）的高级变体，解决特定的使用场景。

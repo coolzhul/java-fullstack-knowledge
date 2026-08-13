@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Scikit-learn 机器学习库详解，掌握数据预处理、分类回归聚类算法和模型评估调优
 ---
 
 Scikit-learn（sklearn）是 Python 传统机器学习的瑞士军刀。API 设计优雅一致，覆盖从预处理到模型评估的完整流程。

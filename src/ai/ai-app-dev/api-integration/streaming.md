@@ -7,6 +7,7 @@ category:
 tag:
   - API
   - SSE
+description: 流式输出完全指南，涵盖 SSE 协议原理、Python/Java/JavaScript 三端实现及打字机效果集成
 ---
 
 # 流式输出完全指南

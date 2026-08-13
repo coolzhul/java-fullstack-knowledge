@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 正则表达式详解，涵盖 re 模块核心方法、常用模式、分组捕获和性能优化技巧
 ---
 
 正则表达式（Regular Expression，regex）是文本匹配的瑞士军刀。Python 的 `re` 模块提供了完整的正则引擎。

@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 面向对象编程详解，涵盖类与实例、继承与多态、魔术方法、属性描述符和 MRO
 ---
 
 ## 1.1 什么是 OOP？

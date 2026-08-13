@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 设计模式实战，涵盖单例、工厂、策略、观察者等常用模式的 Pythonic 实现
 ---
 
 ## 5.1 为什么 Python 的设计模式和 GoF 的不一样？

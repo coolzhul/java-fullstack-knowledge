@@ -7,6 +7,7 @@ category:
 tag:
   - Prompt
   - AI
+description: Prompt 工程模块，掌握与大模型高效沟通的艺术，从基础技巧到高级模式再到系统化评估
 ---
 
 # Prompt 工程

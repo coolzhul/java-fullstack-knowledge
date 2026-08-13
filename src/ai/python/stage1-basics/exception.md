@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 异常处理详解，涵盖 try/except/finally、自定义异常、异常链和最佳实践
 ---
 
 ## 9.1 什么是异常？

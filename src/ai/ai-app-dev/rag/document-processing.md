@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - 文档
+description: RAG 文档处理详解，涵盖多格式文档解析、智能分块策略和元数据提取，是 RAG 系统的根基
 ---
 
 # 文档处理：RAG 系统的地基

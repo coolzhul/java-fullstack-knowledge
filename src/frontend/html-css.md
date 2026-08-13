@@ -9,6 +9,7 @@ tag:
   - CSS
   - 布局
   - 响应式
+description: HTML5 语义化标签、CSS3 Flex/Grid 布局、响应式设计原理、CSS 动画与过渡效果的系统学习指南
 ---
 
 # 📝 HTML5 + CSS3

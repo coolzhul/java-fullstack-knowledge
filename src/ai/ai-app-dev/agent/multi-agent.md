@@ -7,6 +7,7 @@ category:
 tag:
   - Agent
   - Multi-Agent
+description: 多 Agent 协作详解，涵盖架构模式、CrewAI 框架、LangGraph 编排及团队分工协作实战
 ---
 
 ## 引言：一个人干不完的活，一群人来

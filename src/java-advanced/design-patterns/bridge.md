@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 桥接模式详解，将抽象与实现分离，使两者可以独立变化，有效应对多维度的类爆炸问题
 ---
 
 # 桥接 Bridge

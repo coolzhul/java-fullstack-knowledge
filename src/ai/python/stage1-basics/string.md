@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 字符串操作详解，涵盖创建方式、索引切片、常用方法、格式化输出和正则匹配
 ---
 
 ## 4.1 创建方式

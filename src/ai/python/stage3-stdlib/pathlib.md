@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python pathlib 路径操作详解，掌握面向对象的 Path API，替代 os.path 进行跨平台路径处理
 ---
 
 Java 有 `java.io.File` 和 `java.nio.file.Path`，Python 有老牌的 `os` 模块和现代的 `pathlib`。两者功能类似，但 pathlib 更 Pythonic。

@@ -1,3 +1,18 @@
+---
+title: Spring 生态面试题
+icon: mdi:leaf
+order: 2
+category:
+  - 面试
+tag:
+  - Spring
+  - IOC
+  - AOP
+  - Spring Boot
+  - Spring Cloud
+description: Spring 生态面试题，涵盖 IOC 容器原理、AOP 动态代理、Spring Boot 自动配置及 Spring Cloud 微服务组件
+---
+
 # Spring 生态面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -652,6 +667,15 @@ public class UserService {
 | 非 public 方法 | Spring CGLIB 无法代理 | 方法改为 public |
 | 异常被 catch | 没有抛出异常，Spring 不知道失败 | catch 后手动 `TransactionAspectSupport.currentTransactionStatus().setRollbackOnly()` |
 | checked 异常 | 默认只回滚 RuntimeException | `@Transactional(rollbackFor = Exception.class)` |
-| 数据库引擎 | MyISAM 不支持事务 | 改用 InnoDB |
-| 传播行为不对 | `Propagation.NOT_SUPPORTED` 跳过事务 | 使用默认 `REQUIRED` |
+|| 数据库引擎 | MyISAM 不支持事务 | 改用 InnoDB |
+|| 传播行为不对 | `Propagation.NOT_SUPPORTED` 跳过事务 | 使用默认 `REQUIRED` |
+
+## 延伸阅读
+
+- [Spring IOC](../spring/ioc.md) — 容器原理、Bean 生命周期、循环依赖
+- [Spring AOP](../spring/aop.md) — 代理机制、切面编程
+- [Spring Boot](../spring/boot.md) — 自动配置、Starter 原理
+- [Spring Cloud](../spring/cloud.md) — 微服务、注册中心、配置中心
+- [Spring Security](../spring/security.md) — JWT 认证、权限控制
+- [MyBatis](../spring/mybatis/mybatis.md) — ORM 原理、动态 SQL
 

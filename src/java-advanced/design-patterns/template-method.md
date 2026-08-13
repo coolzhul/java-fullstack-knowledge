@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 模板方法模式详解，在父类定义算法骨架延迟子类实现，实现代码复用和扩展，广泛用于框架设计
 ---
 
 # 模板方法 Template Method

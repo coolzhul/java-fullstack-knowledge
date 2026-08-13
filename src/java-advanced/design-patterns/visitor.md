@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 访问者模式详解，在不修改类结构的前提下定义新操作，将操作逻辑从数据结构中分离出来
 ---
 
 # 访问者 Visitor

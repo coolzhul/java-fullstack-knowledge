@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 代码质量管理，涵盖 Black 格式化、isort 排序、mypy 类型检查、pytest 测试和 pre-commit 钩子
 ---
 
 ## 6.1 格式化工具

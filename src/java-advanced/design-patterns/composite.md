@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 组合模式详解，将对象组合成树形结构，使单个对象与组合对象的使用保持一致，适用于文件系统和组织架构
 ---
 
 # 组合 Composite

@@ -7,6 +7,7 @@ category:
 tag:
   - Git
   - 版本控制
+description: Git 版本控制核心知识，从基础操作到高级技巧，涵盖分支策略、冲突解决、回滚与面试高频考点
 ---
 
 # Git 版本控制

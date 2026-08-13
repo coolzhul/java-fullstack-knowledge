@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 上下文管理器详解，涵盖 with 语句原理、自定义上下文管理器和 contextlib 标准库
 ---
 
 ## 4.1 为什么需要上下文管理器？

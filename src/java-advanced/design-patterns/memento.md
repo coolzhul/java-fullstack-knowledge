@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 备忘录模式详解，在不破坏封装的前提下捕获和恢复对象内部状态，实现撤销操作和状态回滚
 ---
 
 # 备忘录 Memento

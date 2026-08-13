@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 观察者模式详解，定义对象间一对多的依赖关系，状态变化时自动通知所有观察者，是事件驱动架构的基础
 ---
 
 # 观察者 Observer

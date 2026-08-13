@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 基础
+description: Java 基础知识模块总览，涵盖语法基础、面向对象、集合框架、IO/NIO、并发编程、泛型注解、Lambda 与 Stream、异常处理、反射机制等核心知识体系
 ---
 
 # Java基础

@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python JSON 处理详解，涵盖 json 模块的 dumps/loads、自定义序列化、文件读写和性能优化
 ---
 
 JSON（JavaScript Object Notation）是互联网最常用的数据交换格式。Python 的 `json` 模块是标准库的一部分，不需要额外安装。

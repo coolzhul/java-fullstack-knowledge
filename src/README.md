@@ -70,6 +70,7 @@ features:
 
 copyright: false
 footer: MIT 协议 | 版权所有 © 2024-present coolzhul
+description: 从入门到精通的 Java 全栈知识库，涵盖 Java 基础、进阶、Spring 生态、数据库、分布式、工程化、架构设计、前端基础、AI 技术栈和面试题库
 ---
 
 ## 快速导航

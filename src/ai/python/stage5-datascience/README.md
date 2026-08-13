@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: 数据科学入门阶段，掌握 NumPy 数值计算、Pandas 数据分析和 Matplotlib 数据可视化
 ---
 
 # 阶段五：数据处理

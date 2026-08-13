@@ -8,6 +8,7 @@ tag:
   - Java
   - 集合
   - Collection
+description: Java 集合框架全面解析，从 List/Set/Map/Queue 基础用法到底层源码原理，涵盖 ArrayList 扩容机制、HashMap 红黑树转换、ConcurrentHashMap 并发安全等核心知识点
 ---
 
 # Java 集合框架

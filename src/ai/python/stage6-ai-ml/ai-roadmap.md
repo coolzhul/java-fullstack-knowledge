@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: AI 工程师成长路线图，从 Python 基础到机器学习再到大模型应用的完整学习路径
 ---
 
 ## AI 技术栈全景图

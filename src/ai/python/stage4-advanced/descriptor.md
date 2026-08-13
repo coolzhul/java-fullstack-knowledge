@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 描述符协议详解，理解 property 底层原理和描述符在 ORM 框架中的核心应用
 ---
 
 ## 3.1 什么是描述符？

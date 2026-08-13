@@ -8,6 +8,7 @@ tag:
   - Java基础
   - 新特性
   - 版本演进
+description: Java 版本特性演进全景，从 Java 8 的 Lambda/Stream 到 Java 21 的虚拟线程和模式匹配，系统梳理每个 LTS 版本的核心新特性与实战应用
 ---
 
 # Java 新特性演进

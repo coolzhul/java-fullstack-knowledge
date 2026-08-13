@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 数据结构详解，涵盖列表、元组、字典、集合的操作方法和使用场景，对比 Java 集合框架
 ---
 
 ## 5.1 列表 list

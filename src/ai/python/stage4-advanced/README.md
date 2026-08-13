@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 高级阶段，涵盖并发编程、元类、描述符、类型系统和代码质量管理
 ---
 
 # 阶段四：高级编程

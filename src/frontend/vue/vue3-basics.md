@@ -10,6 +10,7 @@ tag:
   - 响应式
   - Pinia
   - Vue Router
+description: Vue 3 基础入门，涵盖组合式 API、ref/reactive 响应式、组件通信、Pinia 状态管理和 Vue Router 路由
 ---
 
 # 💚 Vue 3 基础

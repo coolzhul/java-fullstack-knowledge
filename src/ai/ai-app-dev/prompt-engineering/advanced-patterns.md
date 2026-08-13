@@ -7,6 +7,7 @@ category:
 tag:
   - Prompt
   - AI
+description: Prompt 高级模式详解，涵盖思维链、少样本学习、角色扮演和结构化输出等让 AI 专家级思考的技巧
 ---
 
 # Prompt 高级模式：让 AI 像专家一样思考

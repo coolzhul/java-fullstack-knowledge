@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 抽象工厂模式详解，通过提供创建一系列相关对象的接口，实现产品族的一致性，适用于跨平台 UI 等场景
 ---
 
 # 抽象工厂 Abstract Factory

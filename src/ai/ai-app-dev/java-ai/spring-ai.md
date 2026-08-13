@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - Spring AI
+description: Spring AI 框架详解，Spring 官方的 AI 集成方案，统一抽象多模型调用与向量存储操作
 ---
 
 # Spring AI：Spring 官方的 AI 集成框架

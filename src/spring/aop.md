@@ -9,6 +9,7 @@ tag:
   - Spring框架
   - AOP
   - 面向切面编程
+description: Spring AOP 面向切面编程深入原理，涵盖动态代理机制（JDK/CGLIB）、切点表达式语法、通知类型、切面执行顺序及 AOP 在日志事务监控中的实战应用
 ---
 
 # AOP 深入原理
@@ -1390,3 +1391,5 @@ A：
 
 - 上一篇：[IOC 容器](./ioc.md)
 - 下一篇：[Spring MVC](./mvc.md)
+- [Java 反射](../java-basic/reflection.md) — AOP 底层依赖反射机制
+- [并发编程](../java-basic/concurrency.md) — 线程安全、锁机制

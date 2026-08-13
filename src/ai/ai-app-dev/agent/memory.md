@@ -7,6 +7,7 @@ category:
 tag:
   - Agent
   - 记忆
+description: Agent 记忆系统详解，涵盖短期与长期记忆管理、对话上下文维护、Mem0 集成及个人助手实战
 ---
 
 ## 引言：没有记忆的 Agent 只能"失忆"

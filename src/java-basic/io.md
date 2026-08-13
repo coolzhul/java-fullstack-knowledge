@@ -8,6 +8,7 @@ tag:
   - Java
   - IO
   - NIO
+description: Java IO/NIO 体系全面梳理，从传统字节流字符流到 NIO 的 Channel/Buffer/Selector 模型，理清整个 IO 体系的设计脉络和最佳实践
 ---
 
 # Java IO/NIO

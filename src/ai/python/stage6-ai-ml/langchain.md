@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: LangChain 大模型应用框架详解，掌握链式调用、Agent 智能体、记忆管理和工具集成
 ---
 
 ## 为什么需要 LangChain？

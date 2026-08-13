@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 语法
+description: Java 语法基础全面梳理，涵盖数据类型、变量、运算符、流程控制、字符串处理、数组等核心语法，深入讲解浮点精度、Integer 缓存等易踩坑的底层细节
 ---
 
 # Java 语法基础

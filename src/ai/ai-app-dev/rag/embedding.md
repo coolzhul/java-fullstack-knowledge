@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - Embedding
+description: 向量化与 Embedding 详解，让机器理解文本语义，涵盖向量模型选型、维度选择和相似度计算
 ---
 
 # 向量化与 Embedding：让机器理解文本的语义

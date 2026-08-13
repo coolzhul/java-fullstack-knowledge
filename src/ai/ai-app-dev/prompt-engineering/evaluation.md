@@ -7,6 +7,7 @@ category:
 tag:
   - Prompt
   - AI
+description: Prompt 评估与优化，建立数据驱动的迭代方法，通过量化指标和 A/B 测试持续提升提示效果
 ---
 
 # Prompt 评估与优化：用数据驱动迭代

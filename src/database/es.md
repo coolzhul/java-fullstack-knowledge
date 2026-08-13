@@ -1,13 +1,14 @@
 ---
 title: Elasticsearch
 icon: search
-order: 3
+order: 6
 category:
   - 数据库
 tag:
   - Elasticsearch
   - 搜索
   - ELK
+description: Elasticsearch 搜索引擎核心知识，涵盖倒排索引原理、索引设计、查询优化与 ELK 实战
 ---
 
 # Elasticsearch

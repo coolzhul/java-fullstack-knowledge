@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 工厂方法模式详解，定义创建对象的接口让子类决定实例化哪个类，实现对象创建与使用的解耦
 ---
 
 # 工厂方法 Factory Method

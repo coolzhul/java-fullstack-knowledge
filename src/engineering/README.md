@@ -11,6 +11,7 @@ tag:
   - Nginx
   - Docker
   - CI/CD
+description: Java 全栈工程化工具箱，涵盖 Maven 构建、Git 版本控制、Linux 运维、Docker 容器化、Nginx 与 CI/CD
 ---
 
 # 🛠️ 工程化

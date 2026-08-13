@@ -7,6 +7,7 @@ category:
 tag:
   - API
   - OpenAI
+description: OpenAI API 完全指南，涵盖 Chat Completions 接口、参数调优、Token 计费和错误处理最佳实践
 ---
 
 # OpenAI API 完全指南

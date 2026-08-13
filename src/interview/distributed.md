@@ -1,3 +1,17 @@
+---
+title: 分布式面试题
+icon: mdi:network
+order: 5
+category:
+  - 面试
+tag:
+  - 分布式
+  - 分布式锁
+  - 分布式事务
+  - 消息队列
+description: 分布式面试题，涵盖分布式锁实现对比、分布式事务方案、消息队列选型及一致性保证等核心问题
+---
+
 # 分布式面试题
 
 > 持续更新中 | 最后更新：2026-04-02
@@ -562,6 +576,14 @@ if (lock.tryLock(5, 30, TimeUnit.SECONDS)) {
 | 唯一索引 | 插入去重 | 数据库保证，最可靠 | 依赖数据库，已存在数据不适用 |
 | Token 机制 | 表单提交 | 简单有效 | 需要额外接口获取 Token |
 | 乐观锁 | 更新操作 | 无锁，并发性能好 | 只适用于更新场景 |
-| 状态机 | 业务状态流转 | 符合业务语义 | 状态设计要合理 |
-| 分布式锁 | 通用场景 | 灵活 | 引入外部组件，性能损耗 |
+|| 状态机 | 业务状态流转 | 符合业务语义 | 状态设计要合理 |
+|| 分布式锁 | 通用场景 | 灵活 | 引入外部组件，性能损耗 |
+
+## 延伸阅读
+
+- [消息队列](../distributed/mq.md) — RocketMQ/Kafka/RabbitMQ 对比
+- [Kafka](../distributed/kafka.md) — 架构原理、高可用、性能优化
+- [分布式事务](../distributed/transaction.md) — Seata、TCC、Saga
+- [RPC 框架](../distributed/rpc.md) — gRPC、Dubbo 原理
+- [Spring Cloud](../spring/cloud.md) — 微服务注册、配置、网关
 

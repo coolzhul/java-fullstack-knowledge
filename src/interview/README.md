@@ -1,3 +1,12 @@
+---
+title: 面试题库
+icon: mdi:clipboard-text
+order: 0
+category:
+  - 面试
+description: 精选 Java 全栈面试高频题，按专题分类涵盖 Java 基础、Spring 生态、数据库、分布式、Kafka 和架构设计
+---
+
 # 面试题库
 
 精选 Java 全栈面试高频题，按专题分类，持续更新中。

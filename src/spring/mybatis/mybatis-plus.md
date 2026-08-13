@@ -8,6 +8,7 @@ tag:
   - MyBatis-Plus
   - ORM
   - CRUD
+description: MyBatis-Plus 实战开发指南，涵盖通用 CRUD 操作、Wrapper 条件构造器、分页插件、代码生成器、乐观锁、逻辑删除等开箱即用的增强功能，大幅提升 DAO 层开发效率
 ---
 
 # MyBatis-Plus 实战
@@ -466,5 +467,6 @@ MyBatis-Plus 是 MyBatis 的增强工具，不是替代品。它在 MyBatis 基�
 ## 延伸阅读
 
 - [MyBatis 核心原理](mybatis.md) — 原生 MyBatis 架构、动态 SQL、缓存
-- [MySQL](../database/mysql.md) — 索引优化、SQL 调优
-- [Spring Boot](../spring/boot.md) — 自动配置原理
+- [MySQL](../../database/mysql.md) — 索引优化、SQL 调优
+- [Spring Boot](../../spring/boot.md) — 自动配置原理、MyBatis-Plus 自动配置
+- [MySQL 索引优化](../../database/mysql-index.md) — 索引优化对查询性能的影响

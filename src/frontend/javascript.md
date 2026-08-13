@@ -9,6 +9,7 @@ tag:
   - ES6
   - 异步编程
   - DOM
+description: JavaScript 核心知识，涵盖 ES6+ 新特性、异步编程与事件循环、DOM/BOM 操作、原型链继承和模块化开发
 ---
 
 # ⚡ JavaScript

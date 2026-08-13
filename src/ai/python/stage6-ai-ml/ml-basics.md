@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: 机器学习基础入门，涵盖监督学习、无监督学习核心算法和 Scikit-learn 实战
 ---
 
 ## 什么是机器学习？

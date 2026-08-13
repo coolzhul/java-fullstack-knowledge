@@ -8,6 +8,7 @@ tag:
   - Java
   - JVM
   - 内存模型
+description: JVM 原理详解，涵盖运行时数据区、类加载器双亲委派、内存模型 JMM 和字节码执行引擎
 ---
 
 # JVM 原理
@@ -978,3 +979,5 @@ jstack <PID> | grep <hex_tid> -A 30
 - 下一篇：[垃圾回收](gc.md) — GC 算法、收集器选择、调优实战
 - [性能调优](tuning.md) — JVM 参数、Arthas 诊断、常见问题排查
 - [并发编程](../java-basic/concurrency.md) — 线程安全、锁机制、AQS
+- [Spring IOC](../spring/ioc.md) — Bean 生命周期依赖类加载机制
+- [Java 反射](../java-basic/reflection.md) — 反射与类加载的关系

@@ -8,6 +8,7 @@ tag:
   - Spring
   - Spring Boot
   - Spring Cloud
+description: Spring 生态知识模块总览，涵盖 IOC 容器、AOP 面向切面、Spring Boot 自动配置、Spring MVC Web 开发、Spring Cloud 微服务、安全认证及工作流引擎等核心技术栈
 ---
 
 # Spring生态

@@ -9,6 +9,7 @@ tag:
   - 类型系统
   - 泛型
   - 装饰器
+description: TypeScript 类型系统详解，涵盖基础类型与接口、泛型高级用法、类型推导工具类型及装饰器模式
 ---
 
 # 📘 TypeScript

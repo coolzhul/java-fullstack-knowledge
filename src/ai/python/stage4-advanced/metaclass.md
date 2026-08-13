@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 元类详解，深入理解类的创建过程、type 元类、__new__ 和 __init_subclass__ 高级用法
 ---
 
 ## 2.1 类也是对象

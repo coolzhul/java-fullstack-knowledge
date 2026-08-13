@@ -7,6 +7,7 @@ category:
 tag:
   - Java基础
   - 异常处理
+description: Java 异常处理完全指南，从异常体系架构设计到 Checked/Unchecked 异常区别，深入讲解 try-with-resources、自定义异常及企业级异常处理最佳实践
 ---
 
 # Java 异常处理完全指南
@@ -764,3 +765,9 @@ mindmap
 | 异常要传播吗？ | 向上传播，在合适的层次统一处理 |
 
 掌握异常处理不仅仅是记住语法规则，更重要的是理解背后的设计哲学：**让错误可追踪、可恢复、可诊断**。
+
+## 延伸阅读
+
+- [Spring MVC](../spring/mvc.md) — 全局异常处理 @ControllerAdvice
+- [Spring Boot](../spring/boot.md) — 异常处理自动配置
+- [并发编程](concurrency.md) — InterruptedException 等并发异常

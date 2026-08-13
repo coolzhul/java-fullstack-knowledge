@@ -9,6 +9,7 @@ tag:
   - Hooks
   - JSX
   - 状态管理
+description: React 基础入门，涵盖 JSX 语法、函数组件与 Hooks、Props 传递、路由配置和状态管理方案
 ---
 
 # ⚛️ React 基础

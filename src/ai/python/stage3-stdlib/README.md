@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python 标准库精讲，涵盖 collections、json、datetime、logging、pathlib、re、typing 和包管理
 ---
 
 # 阶段三：标准库与包管理

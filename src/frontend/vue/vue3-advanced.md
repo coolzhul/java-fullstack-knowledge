@@ -10,6 +10,7 @@ tag:
   - 性能优化
   - SSR
   - 组件设计
+description: Vue 3 进阶内容，深入响应式原理、虚拟 DOM 与 Diff 算法、性能优化、SSR 服务端渲染及组件设计模式
 ---
 
 # 🚀 Vue 3 进阶

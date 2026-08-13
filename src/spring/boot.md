@@ -7,6 +7,7 @@ category:
 tag:
   - Spring
   - Spring Boot
+description: Spring Boot 核心机制全面解析，涵盖自动配置原理、Starter 依赖管理、自定义 Starter 开发、配置文件体系、嵌入式容器及生产级部署最佳实践
 ---
 
 # Spring Boot
@@ -1118,3 +1119,6 @@ class UserControllerSliceTest {
 - 上一篇：[Spring AOP](aop.md) — 切面编程、代理机制
 - 下一篇：[Spring MVC](mvc.md) — RESTful API、参数校验
 - [Spring Cloud](cloud.md) — 微服务架构、服务治理
+- [Docker 容器化](../engineering/docker.md) — Spring Boot 应用容器化部署
+- [CI/CD](../engineering/cicd.md) — 自动化构建与部署
+- [MySQL](../database/mysql.md) — 索引优化、SQL 调优

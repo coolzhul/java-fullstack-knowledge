@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 迭代器模式详解，提供统一方法遍历聚合对象而不暴露底层结构，是 Java 集合框架的遍历基础
 ---
 
 # 迭代器 Iterator

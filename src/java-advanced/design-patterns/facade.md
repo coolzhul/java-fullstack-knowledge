@@ -7,6 +7,7 @@ category:
 tag:
   - Java
   - 设计模式
+description: 外观模式详解，为复杂子系统提供统一的高层接口，降低使用难度，常用于封装第三方 SDK 和分层架构
 ---
 
 # 外观 Facade

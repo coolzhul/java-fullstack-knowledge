@@ -8,6 +8,7 @@ tag:
   - 部署
   - Ollama
   - vLLM
+description: AI 应用部署方案详解，涵盖 Ollama 本地推理、vLLM 高性能推理服务和云端部署最佳实践
 ---
 
 # 部署方案

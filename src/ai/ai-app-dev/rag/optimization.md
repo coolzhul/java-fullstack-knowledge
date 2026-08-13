@@ -7,6 +7,7 @@ category:
 tag:
   - RAG
   - 优化
+description: RAG 优化指南，从能用到好用，涵盖检索质量提升、生成效果优化和端到端评估体系
 ---
 
 # RAG 优化：从能用 到好用

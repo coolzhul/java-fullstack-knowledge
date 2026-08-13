@@ -9,6 +9,7 @@ tag:
   - LLM
   - RAG
   - Agent
+description: AI 大模型应用开发完整技术栈，从 Prompt 工程到 RAG 检索增强，再到 Agent 智能体和 Java AI 生产落地
 ---
 
 # AI 大模型应用开发

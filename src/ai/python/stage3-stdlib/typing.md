@@ -6,6 +6,7 @@ category:
   - AI
 tag:
   - Python
+description: Python typing 类型注解详解，涵盖基础类型、泛型 TypeVar、Protocol 和类型检查工具
 ---
 
 ## 9.1 为什么需要类型注解？

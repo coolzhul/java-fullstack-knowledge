@@ -9,6 +9,7 @@ tag:
   - RocketMQ
   - Kafka
   - RabbitMQ
+description: 消息队列核心知识，涵盖 RocketMQ、Kafka、RabbitMQ 三大 MQ 的原理对比与消息可靠性保障方案
 ---
 
 # 消息队列
